@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Rapolu Nithin Raj</title>
+  <style>
+    /* Clean, professional typography optimized for ATS and print */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333333;
+      line-height: 1.5;
+      margin: 0;
+      padding: 40px;
+      background-color: #ffffff;
+    }
+
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin: 0 0 5px 0;
+      color: #111111;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-info {
+      font-size: 13px;
+      color: #555555;
+      margin-bottom: 15px;
+    }
+
+    .contact-info a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #cccccc;
+      margin: 20px 0;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: bold;
+      color: #111111;
+      text-transform: uppercase;
+      margin: 0 0 10px 0;
+      letter-spacing: 0.5px;
+    }
+
+    .section-title {
+      border-bottom: 2px solid #333333;
+      padding-bottom: 3px;
+      margin-bottom: 15px;
+    }
+
+    .skills-list {
+      margin-bottom: 20px;
+    }
+
+    .skills-group {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .skills-group strong {
+      color: #111111;
+    }
+
+    .experience-item, .project-item {
+      margin-bottom: 20px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .item-title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #111111;
+    }
+
+    .item-date, .item-location {
+      font-size: 13px;
+      color: #666666;
+      font-style: italic;
+    }
+
+    .item-subtitle {
+      font-size: 14px;
+      font-weight: bold;
+      color: #444444;
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      font-size: 14px;
+      margin-bottom: 5px;
+      color: #444444;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .cert-item {
+      font-size: 14px;
+      color: #444444;
+    }
+
+    /* Print optimizations */
+    @media print {
+      body {
+        padding: 0;
+        color: #000000;
+        background-color: #ffffff;
+      }
+      .resume-container {
+        max-width: 100%;
+      }
+      .contact-info a {
+        color: #000000;
+        text-decoration: none;
+      }
+      hr {
+        border-top: 1px solid #000000;
+      }
+      .section-title {
+        border-bottom: 2px solid #000000;
+      }
+    }
+
+    /* Floating Print Button Styles */
+    .print-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 10px 18px;
+      background-color: #0056b3;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: all 0.2s ease;
+      z-index: 1000;
+    }
+
+    .print-btn:hover {
+      background-color: #004085;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .print-btn svg {
+      stroke-width: 2.5;
+    }
+
+    @media print {
+      .print-btn {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating print button for recruiter convenience -->
+  <button onclick="window.print()" class="print-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+    Print / Save as PDF
+  </button>
+
+  <div class="resume-container">
+    
+    <header>
+      <h1>Rapolu Nithin Raj</h1>
+      <div class="contact-info">
+        Phone: +91 8330963324 &bull; Email: <a href="mailto:rapolunithinr@gmail.com">rapolunithinr@gmail.com</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/rapolunithinraj/" target="_blank">linkedin.com/in/rapolunithinraj</a> &bull; 
+        GitHub: <a href="https://github.com/rnr3324" target="_blank">github.com/rnr3324</a>
+      </div>
+    </header>
+
+    <div class="section-title">
+      <h2>Professional Summary</h2>
+    </div>
+    <p style="font-size: 14px; color: #444444; margin: 0 0 20px 0;">
+      Results-driven Technology Specialist and Cybersecurity Analyst with hands-on experience designing intelligent security platforms and automated workflows. Proven track record of operating at the intersection of AI, digital forensics, and full-stack software development to build solutions that defend infrastructure and correlate actionable intelligence. Certified in cloud operations and baseline security standards.
+    </p>
+
+    <div class="section-title">
+      <h2>Technical Skills</h2>
+    </div>
+    <div class="skills-list">
+      <div class="skills-group">
+        <strong>Cybersecurity:</strong> Vulnerability Assessment, Threat Intelligence, SOC Operations, Network Security, Digital Forensics, Reconnaissance, Security Research, Incident Response, SIEM Concepts, OSINT (Open Source Intelligence).
+      </div>
+      <div class="skills-group">
+        <strong>Programming & Development:</strong> Python, JavaScript, React, Node.js, API Development, Database Management, Backend Development, Frontend Development, Full Stack Development, Software Architecture.
+      </div>
+      <div class="skills-group">
+        <strong>AI & Automation:</strong> AI-powered systems, Automation workflows, Machine learning concepts, Data analysis, Intelligent monitoring, LLM integration.
+      </div>
+      <div class="skills-group">
+        <strong>Tools & Platforms:</strong> Linux, GitHub, Docker, Virtual Machines, Cloud Concepts, REST APIs, Security Tools, Networking Tools.
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h2>Professional Experience</h2>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Intern</span>
+        <span class="item-date">Apr 2026 – Present</span>
+      </div>
+      <div class="item-subtitle">Hackers Gurukul (Remote, India)</div>
+      <ul>
+        <li>Exploring new cybersecurity tools, practical security approaches, and real-world techniques to strengthen digital security.</li>
+        <li>Improving skills in ethical hacking, OSINT, network security, and security analysis while learning from experienced professionals.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Cyber Security Intern (Best Performer 🏆)</span>
+        <span class="item-date">Oct 2025 – Dec 2025</span>
+      </div>
+      <div class="item-subtitle">Elevate Labs (Remote)</div>
+      <ul>
+        <li>Successfully completed a comprehensive Cyber Security Internship, recognized as the Best Performer for exceptional skills and dedication.</li>
+        <li>Worked on real-world projects involving Network Security, Vulnerability Assessment, Penetration Testing, Security Monitoring, and Incident Response.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Open Source Contributor</span>
+        <span class="item-date">Ongoing</span>
+      </div>
+      <div class="item-subtitle">Various Security & OSINT Communities</div>
+      <ul>
+        <li>Designed and maintained modular scraping components for public OSINT and reconnaissance frameworks.</li>
+        <li>Scripted network recon automation tools to parse and map IP spaces and domain DNS configurations.</li>
+        <li>Active participant in cybersecurity capture-the-flag (CTFs) and digital forensics challenges.</li>
+      </ul>
+    </div>
+
+    <div class="section-title">
+      <h2>Education</h2>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Bachelors of Technology in Computer Science and Engineering - CYBER SECURITY</span>
+        <span class="item-date">July 2023 – April 2027</span>
+      </div>
+      <div class="item-subtitle">AVN Institute of Engineering and Technology (Hyderabad, India)</div>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Board of Intermediate</span>
+        <span class="item-date">April 2021 – May 2023</span>
+      </div>
+      <div class="item-subtitle">Narayana Junior College (Hyderabad, India)</div>
+    </div>
+
+    <div class="experience-item">
+      <div class="item-header">
+        <span class="item-title">Board of Secondary School</span>
+        <span class="item-date">June 2020 – March 2021</span>
+      </div>
+      <div class="item-subtitle">Bhashyam High School (Hyderabad, India)</div>
+    </div>
+
+    <div class="section-title">
+      <h2>Technical Projects</h2>
+    </div>
+
+    <div class="project-item">
+      <div class="item-header">
+        <span class="item-title">NetScan Pro</span>
+        <span class="item-date">Python, React, Node.js, Docker, AI Models</span>
+      </div>
+      <ul>
+        <li>Engineered a network intelligence platform featuring host discovery, service identification, and vulnerability correlation.</li>
+        <li>Implemented interactive SVG network topology graphs and real-time SIEM alerts to streamline investigations.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="item-header">
+        <span class="item-title">VakeelSaab AI</span>
+        <span class="item-date">React, Node.js, AI Integration, REST APIs</span>
+      </div>
+      <ul>
+        <li>Built a conversational agent utilizing LLMs to parse document structures, answer legal inquiries, and automate document formatting workflows.</li>
+        <li>Implemented strict prompt constraints to maintain response alignment and eliminate hallucinated outputs.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="item-header">
+        <span class="item-title">Fake Image Detection System</span>
+        <span class="item-date">Python, TensorFlow, OpenCV, Flask</span>
+      </div>
+      <ul>
+        <li>Researched and constructed an image authenticity detector utilizing deep learning models and digital forensics image metadata analysis.</li>
+        <li>Designed scanning scripts to identify altered elements, compression discrepancies, and deepfake patterns.</li>
+      </ul>
+    </div>
+
+    <div class="section-title">
+      <h2>Certifications</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-item">&bull; AI Powered Cyber Security &ndash; HackersGurukul</div>
+      <div class="cert-item">&bull; Python Programming Certification &ndash; SIIT Academy</div>
+      <div class="cert-item">&bull; Cyber Security Certification &ndash; Udemy</div>
+      <div class="cert-item">&bull; Networking Concepts &ndash; Cisco Networking Academy (NetAcad)</div>
+      <div class="cert-item">&bull; Programming Fundamentals &ndash; StudentTribes</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
